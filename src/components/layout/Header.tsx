@@ -50,7 +50,7 @@ export function Header() {
         </nav>
 
         <a
-          href="#contact-form"
+          href="/#contact-form"
           className="hidden rounded-full bg-brown px-5 py-2.5 text-[16px] font-semibold text-white transition-all duration-150 hover:bg-brown-600 active:scale-[0.98] lg:inline-block"
         >
           Book Appointment
@@ -111,7 +111,7 @@ export function Header() {
                 Call {site.phone}
               </a>
               <a
-                href="#contact-form"
+                href="/#contact-form"
                 onClick={() => setOpen(false)}
                 className="min-h-11 rounded-full bg-brown py-2.5 text-center text-sm font-semibold text-white flex items-center justify-center"
               >

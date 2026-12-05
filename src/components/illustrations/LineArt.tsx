@@ -2,8 +2,8 @@
 // photograph isn't appropriate. Each mark is a deliberate, recognisable
 // continuous-line figure (not abstract circles/dots) so the subject reads
 // even without the heading nearby.
-// Palette: #613E37 (brown) / #CA9585 (rose) as primary strokes, #5DAEDB (blue)
-// and #F88379 (coral) as sparing accent — matching the locked token set.
+// Palette: #613E37 (brown) / #CA9585 (rose) as primary strokes, with
+// #F88379 (coral) as a sparing accent — matching the locked token set.
 import type { ReactElement } from "react";
 
 export type LineArtVariant =
@@ -36,7 +36,7 @@ function PregnancyMark() {
         fill="none"
         strokeLinecap="round"
       />
-      <circle cx="128" cy="60" r="5" fill="#5DAEDB" opacity="0.8" />
+      <circle cx="128" cy="60" r="5" fill="#CA9585" opacity="0.8" />
     </>
   );
 }
@@ -75,7 +75,7 @@ function VbacMark() {
       />
       <circle cx="60" cy="100" r="4" fill="#CA9585" />
       <circle cx="100" cy="100" r="4" fill="#F88379" />
-      <circle cx="140" cy="100" r="4" fill="#5DAEDB" />
+      <circle cx="140" cy="100" r="4" fill="#CA9585" />
     </>
   );
 }
@@ -104,7 +104,7 @@ function FertilityMark() {
         strokeLinejoin="round"
         fill="none"
       />
-      <circle cx="100" cy="158" r="6" fill="#5DAEDB" opacity="0.8" />
+      <circle cx="100" cy="158" r="6" fill="#CA9585" opacity="0.8" />
     </>
   );
 }
@@ -171,7 +171,7 @@ function JourneyMark() {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <circle cx="32" cy="118" r="5" fill="#5DAEDB" opacity="0.85" />
+      <circle cx="32" cy="118" r="5" fill="#CA9585" opacity="0.85" />
       <circle cx="96" cy="100" r="5" fill="#CA9585" opacity="0.9" />
       <circle cx="146" cy="112" r="5" fill="#F88379" opacity="0.85" />
       <circle cx="176" cy="126" r="4" fill="#613E37" opacity="0.6" />
@@ -199,7 +199,7 @@ function SupportMark() {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <circle cx="146" cy="92" r="4" fill="#5DAEDB" opacity="0.8" />
+      <circle cx="146" cy="92" r="4" fill="#CA9585" opacity="0.8" />
     </>
   );
 }
