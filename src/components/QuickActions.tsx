@@ -5,7 +5,8 @@ import { useEffect, useState } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { site } from "@/lib/site";
 
-const BOOK_HREF = "/contact#contact-form";
+// The appointment form is on the home page; there is no /contact route.
+const BOOK_HREF = "/#contact-form";
 
 function useHideOnFocus() {
   const [hidden, setHidden] = useState(false);

@@ -1,4 +1,4 @@
-import type { NextConfig } from "next";
+import { fileURLToPath } from "node:url";
 
 const cspHeader = `
   default-src 'self';
@@ -18,12 +18,13 @@ const cspHeader = `
   .replace(/\s{2,}/g, " ")
   .trim();
 
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   // Pin the workspace root to this project — a stray package-lock.json in the
   // parent home directory (pre-existing, unrelated to this app) would otherwise
   // confuse Next's root inference.
   turbopack: {
-    root: __dirname,
+    root: fileURLToPath(new URL(".", import.meta.url)),
   },
   async headers() {
     return [
